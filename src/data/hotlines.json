@@ -1,0 +1,66 @@
+{
+    "national": [
+        {
+            "id": "n1",
+            "name": "National Disaster Rescue (NDRRMC)",
+            "number": "911"
+        },
+        {
+            "id": "n2",
+            "name": "Metro Manila Flood & Road Rescue (MMDA)",
+            "number": "136"
+        },
+        {
+            "id": "n3",
+            "name": "Medical & Typhoon Rescue (Red Cross)",
+            "number": "143"
+        },
+        {
+            "id": "n4",
+            "name": "Water & Boat Rescue (Coast Guard)",
+            "number": "0285278481"
+        },
+        {
+            "id": "n5",
+            "name": "Weather & Typhoon Forecasts (PAGASA)",
+            "number": "0282840800"
+        },
+        {
+            "id": "n6",
+            "name": "Downed Power Lines & Blackouts (Meralco)",
+            "number": "16211"
+        },
+        {
+            "id": "n7",
+            "name": "Storm Relief & Food Aid (DSWD)",
+            "number": "0289318101"
+        }
+    ],
+    "makati": [
+        {
+            "id": "m1",
+            "name": "Makati Rescue Emergency Hotline (C3)",
+            "number": "168"
+        },
+        {
+            "id": "m2",
+            "name": "Makati Rescue Landline (C3)",
+            "number": "0288701688"
+        },
+        {
+            "id": "m3",
+            "name": "Makati Police Headquarters",
+            "number": "0288871790"
+        },
+        {
+            "id": "m4",
+            "name": "Makati Central Fire Station",
+            "number": "0288185150"
+        },
+        {
+            "id": "m5",
+            "name": "Ospital ng Makati Emergency Room",
+            "number": "0288826316"
+        }
+    ]
+}

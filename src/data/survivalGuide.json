@@ -1,0 +1,98 @@
+{
+    "before": [
+        {
+            "id": "b1",
+            "title": "Prepare an emergency kit",
+            "detail": "Pack flashlight, extra batteries, whistle, first-aid kit, and documents in a waterproof bag."
+        },
+        {
+            "id": "b2",
+            "title": "Keep food, water, and medicine ready",
+            "detail": "Store at least 3 days of drinking water and ready-to-eat food."
+        },
+        {
+            "id": "b3",
+            "title": "Know where to evacuate",
+            "detail": "Check your nearest Makati barangay evacuation center on the Map tab."
+        },
+        {
+            "id": "b4",
+            "title": "Save emergency contact numbers",
+            "detail": "Keep Makati C3 (168) and NDRRMC numbers accessible."
+        },
+        {
+            "id": "b5",
+            "title": "Listen to weather updates",
+            "detail": "Sync the Alerts tab while online to cache the latest PAGASA advisories."
+        },
+        {
+            "id": "b6",
+            "title": "Make an emergency plan with your family",
+            "detail": "Agree on a meeting spot in case cellular networks go down."
+        }
+    ],
+    "during": [
+        {
+            "id": "d1",
+            "title": "Stay calm, remember to breathe",
+            "detail": "Avoid panic so you can make safe decisions."
+        },
+        {
+            "id": "d2",
+            "title": "Stay away from windows and glass",
+            "detail": "Move to an interior room on a higher floor if flooding starts."
+        },
+        {
+            "id": "d3",
+            "title": "Keep your phone nearby",
+            "detail": "Enable battery saver mode and keep a charged power bank ready."
+        },
+        {
+            "id": "d4",
+            "title": "Listen to emergency announcements",
+            "detail": "Monitor battery-powered radio or cached alerts."
+        },
+        {
+            "id": "d5",
+            "title": "Avoid fallen electrical wires",
+            "detail": "Do not wade through floodwaters near downed posts or exposed outlets."
+        },
+        {
+            "id": "d6",
+            "title": "Follow evacuation orders",
+            "detail": "Evacuate immediately when Makati DRRMO orders pre-emptive evacuation."
+        }
+    ],
+    "after": [
+        {
+            "id": "a1",
+            "title": "Check yourself and others for injuries",
+            "detail": "Apply basic first aid and call emergency rescue if needed."
+        },
+        {
+            "id": "a2",
+            "title": "Stay away from damaged areas",
+            "detail": "Watch out for weakened structures, landslides, and hanging debris."
+        },
+        {
+            "id": "a3",
+            "title": "Listen to official announcements",
+            "detail": "Wait for the official all-clear before returning home."
+        },
+        {
+            "id": "a4",
+            "title": "Keep your surroundings clean",
+            "detail": "Drain stagnant water to prevent leptospirosis and dengue."
+        },
+        {
+            "id": "a5",
+            "title": "Avoid unsafe food and water",
+            "detail": "Boil tap water or drink only sealed bottled water."
+        },
+        {
+            "id": "a6",
+            "title": "Help others when it is safe",
+            "detail": "Check on elderly neighbors and report hazards to your barangay."
+        }
+    ]
+}

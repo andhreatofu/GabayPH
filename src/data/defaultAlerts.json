@@ -1,0 +1,20 @@
+[
+    {
+        "id": "al-1",
+        "source": "NDRRMC - TYPHOON WARNING",
+        "level": "RED WARNING (SIGNAL #3)",
+        "message": "Heavy to torrential rainfall expected over Makati City and Metro Manila. Low-lying barangays near Pasig River and creeks are advised to prepare for pre-emptive evacuation."
+    },
+    {
+        "id": "al-2",
+        "source": "MAKATI DRRMO ADVISORY",
+        "level": "FLOOD WATCH",
+        "message": "Monitor water levels along Makati-Pateros boundary, Pio del Pilar, and San Antonio. Emergency hotline 168 is on 24/7 standby."
+    },
+    {
+        "id": "al-3",
+        "source": "PAGASA - WEATHER BULLETIN",
+        "level": "GALE WARNING",
+        "message": "Strong to gale-force winds expected. Secure loose roofing, avoid downed power lines, and stay indoors."
+    }
+]

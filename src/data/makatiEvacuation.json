@@ -1,0 +1,107 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-1",
+                "name": "Makati City Hall Quadrangle",
+                "barangay": "Poblacion",
+                "address": "J.P. Rizal Ave, Brgy. Poblacion, Makati",
+                "capacity": "500 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0268,
+                    14.5689
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-2",
+                "name": "Pio del Pilar Elementary School",
+                "barangay": "Pio del Pilar",
+                "address": "P. Medina St, Brgy. Pio del Pilar, Makati",
+                "capacity": "300 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0116,
+                    14.5542
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-3",
+                "name": "San Antonio National High School",
+                "barangay": "San Antonio",
+                "address": "Yakal St, Brgy. San Antonio, Makati",
+                "capacity": "250 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0128,
+                    14.5625
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-4",
+                "name": "Pembo Elementary School",
+                "barangay": "Pembo",
+                "address": "Target Range Blvd, Brgy. Pembo, Makati",
+                "capacity": "400 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0585,
+                    14.5471
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-5",
+                "name": "Guadalupe Nuevo Covered Court",
+                "barangay": "Guadalupe Nuevo",
+                "address": "Sgt. Fabian Yabut Circle, Guadalupe Nuevo, Makati",
+                "capacity": "200 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0442,
+                    14.5638
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "evac-6",
+                "name": "Bangkal Elementary School",
+                "barangay": "Bangkal",
+                "address": "Gen. Estrella St, Brgy. Bangkal, Makati",
+                "capacity": "280 families"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    121.0135,
+                    14.5418
+                ]
+            }
+        }
+    ]
+}

@@ -1,0 +1,113 @@
+{
+    "type": "FeatureCollection",
+    "features": [
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "flood-1",
+                "zoneName": "Pio del Pilar / Mayapis Creek Flood Zone",
+                "riskLevel": "HIGH",
+                "description": "High flood susceptibility during heavy monsoon/typhoon rains."
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            121.0075,
+                            14.5585
+                        ],
+                        [
+                            121.0145,
+                            14.5585
+                        ],
+                        [
+                            121.0145,
+                            14.5515
+                        ],
+                        [
+                            121.0075,
+                            14.5515
+                        ],
+                        [
+                            121.0075,
+                            14.5585
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "flood-2",
+                "zoneName": "San Antonio / Malugay Low-Lying Zone",
+                "riskLevel": "MEDIUM",
+                "description": "Moderate street flooding expected during sustained downpours."
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            121.0105,
+                            14.5650
+                        ],
+                        [
+                            121.0165,
+                            14.5650
+                        ],
+                        [
+                            121.0165,
+                            14.5600
+                        ],
+                        [
+                            121.0105,
+                            14.5600
+                        ],
+                        [
+                            121.0105,
+                            14.5650
+                        ]
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
+                "id": "flood-3",
+                "zoneName": "Pasig Riverbank / Poblacion Lowlands",
+                "riskLevel": "HIGH",
+                "description": "Prone to river swelling and storm surge overflow."
+            },
+            "geometry": {
+                "type": "Polygon",
+                "coordinates": [
+                    [
+                        [
+                            121.0240,
+                            14.5715
+                        ],
+                        [
+                            121.0330,
+                            14.5715
+                        ],
+                        [
+                            121.0330,
+                            14.5675
+                        ],
+                        [
+                            121.0240,
+                            14.5675
+                        ],
+                        [
+                            121.0240,
+                            14.5715
+                        ]
+                    ]
+                ]
+            }
+        }
+    ]
+}
